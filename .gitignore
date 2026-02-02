@@ -1,0 +1,33 @@
+# Flutter
+.dart_tool/
+.build/
+build/
+ios/Pods/
+ios/.symlinks/
+android/.gradle/
+android/local.properties
+.flutter-plugins
+.flutter-plugins-dependencies
+
+# Node
+node_modules/
+dist/
+.next/
+
+# Env
+.env
+.env.*
+
+# Docker
+*.log
+
+# OS
+.DS_Store
+
+# IDE
+.idea/
+.vscode/
+
+# Other project repos live in their own GitHub repositories
+qafela-backend/
+qafela-dashboard/
